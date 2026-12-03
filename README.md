@@ -6,7 +6,9 @@ Ride an electric unicycle in Toribash using a native articulated rider, physical
 
 **Windows / Steam / Toribash 5.78 or later / single-player Free Play**
 
-The playable installer is **Toribash-EUC-Alpha-0.1-T82-Discord.zip** (17.64 MB). Obtain the alpha archive from the community distribution or the repository's [Releases page](https://github.com/metawareness/toribash-euc/releases) when it is attached. Do not use GitHub's **Code > Download ZIP** for the playable installer.
+**[Download Alpha 0.1 from GitHub Releases](https://github.com/metawareness/toribash-euc/releases)**
+
+Under Assets, download `Toribash-EUC-Alpha-0.1-T82-Discord.zip` (17.64 MB), not the automatically generated source code ZIP.
 
 1. Open Toribash and enter `/dl v8-alpha-handsonly4p.tbm` in chat.
 2. Once the mod has downloaded, close Toribash.
