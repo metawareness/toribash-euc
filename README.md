@@ -18,8 +18,6 @@ The playable installer is **Toribash-EUC-Alpha-0.1-T82-Discord.zip** (17.64 MB).
 
 **Always use the desktop shortcut** to start the firmware emulator. Internet access is required for initial installation; Python is bundled. If the installer cannot locate the original V8 mod, place the downloaded TBM file beside the installer and retry.
 
-Space advances 10 physics frames; Shift+Space (or N) advances one frame. Lean to accelerate or brake, maintain balance, and experiment with turns and jumps.
-
 ## Share your replays
 
 Try turning, braking, jumping and recovering from falls. Share the revision, a replay or video, and what felt natural or unrealistic.
