@@ -1,0 +1,8 @@
+*.bin
+*.exe
+*.dll
+*.rpl
+*.dat
+*.log
+__pycache__/
+.env
